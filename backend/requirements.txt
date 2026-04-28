@@ -1,0 +1,14 @@
+langchain
+chromadb
+sentence-transformers
+groq
+langdetect
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+chromadb
+groq
+twilio
+africastalking
